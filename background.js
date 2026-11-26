@@ -1,7 +1,6 @@
 // Sélecteurs à supprimer à chaque clic sur l'icône. Modifie cette liste si besoin.
 const SELECTORS = [
-  ".el-table__inner-wrapper", // le bloc collé
-  ".el-loading-mask"          // le loader qui bloque les clics
+  ".el-loading-mask" // le loader qui bloque les clics
 ];
 
 function forceRemove(selectors) {

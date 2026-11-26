@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Force Remove Block",
   "version": "1.0.0",
-  "description": "Au clic sur l'icône, supprime de force les blocs ciblés du DOM (table el-table + loader).",
+  "description": "Au clic sur l'icône, supprime de force le loader (el-loading-mask) du DOM.",
   "permissions": ["activeTab", "scripting"],
   "background": { "service_worker": "background.js" },
   "action": { "default_title": "Supprimer le bloc du DOM" }
